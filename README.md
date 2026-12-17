@@ -34,10 +34,10 @@ An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-comme
 ## Dashboards
 
 ### Excel Dashboard
-*(Add Excel Dashboard Screenshot Here)*
+![Excel Dashboard](06_Dashboard_Screenshot/Excel.png)
 
 ### Power BI Dashboard
-*(Add Power BI Dashboard Screenshot Here)*
+![Power BI Dashboard](06_Dashboard_Screenshot/Power.png)
 
 ## Key Learnings
 - Data cleaning and preprocessing.
