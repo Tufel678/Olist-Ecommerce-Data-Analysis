@@ -1,25 +1,21 @@
 # Olist E-commerce Data Analysis
 
 ## Project Overview
-
 An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-commerce dataset to analyze sales performance, customer behavior, orders, payments, and delivery trends.
 
 ## Tools & Technologies
-
-- Python – Data Cleaning and Exploratory Data Analysis
-- MySQL – Data Analysis and SQL Queries
-- Microsoft Excel – Dashboard Development
-- Power BI – Interactive Data Visualization
+- **Python** – Data Cleaning and Exploratory Data Analysis
+- **MySQL** – Data Analysis and SQL Queries
+- **Microsoft Excel** – Dashboard Development
+- **Power BI** – Interactive Data Visualization
 
 ## Dataset Information
-
 - 99K+ Orders
 - 32K+ Products
 - 3K+ Sellers
 - 100K+ Customers
 
 ## Project Objectives
-
 - Analyze overall sales and revenue performance.
 - Understand customer purchasing behavior.
 - Identify top-performing product categories.
@@ -28,7 +24,6 @@ An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-comme
 - Generate meaningful business insights.
 
 ## Key Analysis Areas
-
 - Sales & Revenue Analysis
 - Customer Analysis
 - Product Category Analysis
@@ -39,15 +34,12 @@ An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-comme
 ## Dashboards
 
 ### Excel Dashboard
-
-*(Add Excel Dashboard Screenshot Here)
+*(Add Excel Dashboard Screenshot Here)*
 
 ### Power BI Dashboard
-
-*(Add Power BI Dashboard Screenshot Here)
+*(Add Power BI Dashboard Screenshot Here)*
 
 ## Key Learnings
-
 - Data cleaning and preprocessing.
 - SQL querying and data analysis.
 - Exploratory Data Analysis using Python.
@@ -55,11 +47,7 @@ An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-comme
 - Business insights and analytical thinking.
 
 ## Conclusion
-
 This project provided practical experience in working with real-world e-commerce data and transforming raw data into meaningful business insights using multiple data analytics tools.
 
----
-
-**Project Type: End-to-End Data Analytics Project
-
-**Domain: E-commerce
+**Project Type:** End-to-End Data Analytics Project  
+**Domain:** E-commerce
