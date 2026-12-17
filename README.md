@@ -34,7 +34,7 @@ An end-to-end E-commerce Data Analysis project using the Olist Brazilian E-comme
 ## Dashboards
 
 ### Excel Dashboard
-![Excel Dashboard](06_Dashboard_Screenshot/Excel.png)
+![Excel Dashboard](06_Dashboard_Screenshot/Execel.png)
 
 ### Power BI Dashboard
 ![Power BI Dashboard](06_Dashboard_Screenshot/Power.png)
